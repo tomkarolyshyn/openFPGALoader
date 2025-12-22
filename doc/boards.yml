@@ -1038,6 +1038,13 @@
   Memory: OK
   Flash: NA
 
+- ID: cora_z7_07s
+  Description: Digilent Cora Z7-07S
+  URL: https://digilent.com/reference/programmable-logic/cora-z7/start
+  FPGA: zynq7000 xc7z007sclg400
+  Memory: OK
+  Flash: NA
+
 - ID: VMM3
   Description: CERN board with VMM3
   URL: https://vmm-srs.docs.cern.ch/
